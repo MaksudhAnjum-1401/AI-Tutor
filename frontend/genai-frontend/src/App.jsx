@@ -7,6 +7,7 @@ import RegistrationPage from './pages/public/RegistrationPage.jsx'
 import LearnerDashboard from './pages/learner/LearnerDashboard.jsx'
 
 function DashboardRoute({ role }) {
+  console.log('DASHBOARD ROUTE IS LOADING')
   const { pathname } = useLocation()
   const path = pathname.replace(/\/+$/, '')
   const page = path.split('/')[2] || 'home'

@@ -140,6 +140,7 @@ function LearnerProgress() {
 }
 
 function LearnerDashboard({ page = 'home' }) {
+    console.log('LEARNER DASHBOARD IS RENDERING', page)
   const content = {
     home: <LearnerHome />,
     profile: <LearnerProfile />,
